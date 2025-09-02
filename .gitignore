@@ -1,0 +1,3 @@
+# Ignore all generated icons
+/icons/*
+!/icons/.gitkeep
